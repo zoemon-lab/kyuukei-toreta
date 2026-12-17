@@ -1,0 +1,27 @@
+{
+  "name": "キュウケイトレタ｜休憩時間がとれたかの記録",
+  "short_name": "キュウケイトレタ",
+  "description": "給食の指導や会議で消えてしまう休憩時間を、1タップで記録。休憩のあいだに仕事が入ったら理由を押すだけで、実際にとれた分が出ます。週・月のとれた割合、じゃまが入った理由のランキング、曜日ごとのとれやすさを表示。話し合いに使える1枚のまとめも印",
+  "id": "/kyuukei-toreta/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f766e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
